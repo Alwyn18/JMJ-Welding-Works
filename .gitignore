@@ -1,0 +1,31 @@
+# Backend
+backend/target/
+backend/src/main/resources/application-dev.yml
+backend/src/main/resources/application-local.yml
+backend/uploads/
+*.log
+
+# Environment
+.env
+.env.*
+.env.local
+
+# Node / Expo Web / Mobile / Workshop App
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+npm-debug.log*
+yarn-error.log*
+.pnp.*
+
+# Auto-sync runtime logs / lock
+.git-auto-sync.log
+.git-auto-sync.lock
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

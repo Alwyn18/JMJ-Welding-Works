@@ -1,0 +1,20 @@
+# Copy to application-dev.yml (gitignored) and paste your Neon / Supabase or local Postgres credentials
+spring:
+  datasource:
+    url: jdbc:postgresql://<your-neon-host>/<dbname>?sslmode=require
+    username: <your-db-username>
+    password: <your-db-password>
+
+app:
+  jwt:
+    secret: replace-with-a-random-64-character-secret-string-before-running-app
+  cloudinary:
+    cloud-name: <your-cloudinary-cloud-name>
+    api-key: <your-cloudinary-api-key>
+    api-secret: <your-cloudinary-api-secret>
+    folder-prefix: jmj-welding
+  bootstrap-owner:
+    enabled: true
+    full-name: Aurther Olivera
+    mobile-number: 9999999999
+    password: Owner@12345
