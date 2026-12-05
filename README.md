@@ -82,3 +82,7 @@ Flyway will automatically create all **23 MVP tables** (`V1__mvp_schema.sql`) an
 - **Quotations**: `GET /api/quotations`, `GET /api/quotations/enquiry/{enquiryId}`, `GET /api/quotations/{id}`, `GET /api/quotations/{id}/revisions`, Owner: `POST/PUT /api/quotations`, `POST /api/quotations/{id}/send`, Customer: `POST /api/quotations/{id}/accept`, `POST /api/quotations/{id}/request-modification`, `POST /api/quotations/{id}/reject`
 - **Orders, Tasks & Updates**: `GET /api/orders`, `GET /api/orders/{id}`, `GET /api/orders/{id}/history`, `GET /api/orders/{id}/updates`, Owner: `PATCH /api/orders/{id}/status`, `POST /api/orders/{id}/payments`, `POST /api/tasks`, `PATCH /api/updates/{id}/visibility`, `GET /api/dashboard/summary`, Owner/Worker: `GET /api/tasks`, `PATCH /api/tasks/{id}/status`, `POST /api/updates`, `POST /api/updates/upload`
 - **Notifications**: `GET /api/notifications`, `GET /api/notifications/unread-count`, `PATCH /api/notifications/{id}/read`, `PATCH /api/notifications/read-all`
+
+## Automatic GitHub Sync (`https://github.com/Alwyn18/JMJ-Welding-Works`)
+- **Background File Watcher**: `scripts/git-auto-sync.ps1` monitors the workspace, debounces edits (10s), commits changes, and pushes automatically to `origin/main` (auto-starts at Windows sign-in via `JMJ-GitHub-AutoSync.vbs` in Startup).
+- **Manual Controls**: Double-click `scripts/start-auto-sync.bat` to start or `scripts/stop-auto-sync.bat` to stop; `.git/hooks/post-commit` also auto-pushes manual commits.
